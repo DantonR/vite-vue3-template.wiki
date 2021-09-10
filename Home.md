@@ -1,6 +1,6 @@
 Welcome to the vite-vue3-template wiki!
 
-`                <%=display.Layout.Container()%>
+`<%=display.Layout.Container()%>
                         <%=display.Layout.Col()%>
                             <td class="full-image" style="border-collapse: collapse; font-size: 0;">
                                 <img src="<%=Master.Email.ImgUrl %>/email/images/2021/danton-test02.jpg" />
