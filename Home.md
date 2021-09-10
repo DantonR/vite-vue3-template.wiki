@@ -8,15 +8,10 @@ Welcome to the vite-vue3-template wiki!
 
 Col Example
 
-`<th class="m-cell" width="400" align="right" style="font-weight: 400; padding: 0; vertical-align: top; width: 400px;">
-                                    <table width="100%" align="center" cellpadding="0" cellspacing="0" border="0">
-                                        <tr>
-                                            <td class="full-image" style="border-collapse: collapse; font-size: 0;">
-                                                
-
-                                            </td>
-                                        </tr>
-                                    </table>
-                                </th>`
+`
+<div>
+ <h1>Tets</h1>
+</div>
+`
 
 
