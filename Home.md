@@ -8,6 +8,10 @@ Welcome to the vite-vue3-template wiki!
 
 Col Example
 
-`<div><h1>Tets</h1></div>`
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
 
 
