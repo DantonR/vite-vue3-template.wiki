@@ -1,4 +1,5 @@
 ```HTML
+<!-- Email Start -->
 <table width="100%" align="center" cellpadding="0" cellspacing="0" border="0">
 <%=bdt.email.display.TableTr.MainHeader("Dantons Test Email", Master.Email)%>
 
@@ -20,18 +21,19 @@
                 </tr>
 
 
-                <!-- two column -->
+                <!-- ROW -->
                 <tr>
                     <td>
                         <table width="100%" align="center" cellpadding="0" cellspacing="0" border="0">
                             <tr>
-                <!-- two column -->
+                <!-- ROW -->
 
-                                <!-- col-1 -->
+                                <!-- COL -->
                                 <th class="m-cell" width="285" align="left" style="font-weight: 400; padding: 0; vertical-align: top; width: 285px;">
                                     <table width="100%" align="center" cellpadding="0" cellspacing="0" border="0">
+                                <!-- COL -->
 
-                                        <!-- TEXT ROW -->
+                                        <!-- TEXT BLOCK -->
                                         <tr>
                                             <td class="text" style="color: #494949; font-family: 'Open Sans', Arial, sans-serif; font-size: 14px; line-height: 24px;">content
                                             </td>
@@ -41,11 +43,12 @@
                                 </th>
                                 <%=bdt.email.display.TableTh.Divider(40)%>
 
-                                <!-- col-2 -->
+                                <!-- COL -->
                                 <th class="m-cell" width="285" align="right" style="font-weight: 400; padding: 0; vertical-align: top; width: 285px;">
                                     <table width="100%" align="center" cellpadding="0" cellspacing="0" border="0">
+                                <!-- COL -->
 
-                                        <!-- IMAGE ROW -->
+                                        <!-- IMAGE BLOCK -->
                                         <tr>
                                             <td class="full-image" style="border-collapse: collapse; font-size: 0;">
                                                 <img src="<%=Master.Email.ImgUrl %>/email/images/2020/lossnay-core.png" />
@@ -57,12 +60,12 @@
                                 </th>
 
 
-                <!-- end two column -->
+                <!-- ROW END -->
                             </tr>
                         </table>
                     </td>
                 </tr>
-                <!-- end two column -->
+                <!-- ROW END -->
 
 
 
@@ -119,4 +122,5 @@
 
 </table>
 <!-- Email End -->
+
 ```
