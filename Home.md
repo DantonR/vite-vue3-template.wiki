@@ -27,4 +27,17 @@ Col Example
                 <%=display.Layout.Container(False)%>
 ```
 
+```
+<!-- Email Start -->
+<table width="100%" align="center" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td align="center" style="background-color: #ffffff;">
+                <table class="container" width="610" align="center" cellpadding="0" cellspacing="0" border="0" style="width: 610px;">
+
+                </table>
+            </td>
+        </tr>
+</table>
+<!-- Email End -->
+```
 
