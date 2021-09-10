@@ -16,7 +16,6 @@ Col Example
                             </td>
                         <%=display.Layout.Col(False)%>
 
-                        <!-- col-2 -->
                         <%=display.Layout.Col()%>
                                     <td class="text" style="color: #333333; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; line-height: 150%;">
                                         <%=display.Br(1)%>
