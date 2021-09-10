@@ -27,6 +27,9 @@ Col Example
                 <%=display.Layout.Container(False)%>
 ```
 
+
+### Tables
+
 ```HTML
 <!-- Email Start -->
 <table width="100%" align="center" cellpadding="0" cellspacing="0" border="0">
